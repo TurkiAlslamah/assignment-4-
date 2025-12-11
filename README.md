@@ -43,7 +43,7 @@ A responsive personal portfolio website showcasing my Software Engineering proje
 ## Project Structure
 
 ```
-assignment-1/
+assignment-4-/
 ├── index.html
 ├── README.md
 ├── .gitignore
@@ -58,18 +58,21 @@ assignment-1/
 └── docs/
     ├── ai-usage-report.md
     └── technical-docs.md
+└── presentation/
+    ├── slide.pdf
+    └── demo.mp4
 ```
 
 ## Local Setup
 
 1. Clone repository
 ```bash
-git clone https://github.com/turkialslamah/assignment-2
+git clone https://github.com/turkialslamah/assignment-4-
 ```
 
 2. Navigate to folder
 ```bash
-cd assignment-1
+cd assignment-4
 ```
 
 3. Open in browser
@@ -135,10 +138,10 @@ See `docs/ai-usage-report.md` for detailed usage.
 ## Assignment Context
 
 - **Course**: Web Development Fundamentals
-- **Assignment**: Assignment 3 - Advanced Functionality
+- **Assignment**: Assignment 4 - final
 - **Weight**: 2% of final grade
 - **Institution**: KFUPM
-- **Due**: Week 13
+- **Due**: Week 5
 
 ## Author
 
